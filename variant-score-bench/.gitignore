@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Generated locally, not committed: both are reproducible from scripts.
+examples/mini_benchmark/
+models/dummy/*.parquet
+
+# Results
+*.csv
+*.parquet
